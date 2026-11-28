@@ -33,7 +33,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 104,
+      "quantity_available": 101,
       "image": "images/SKU-0178.jpg"
     },
     {
@@ -110,7 +110,7 @@
       "price": 131755,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 18,
+      "quantity_available": 17,
       "image": "images/SKU-0162.webp"
     },
     {
@@ -176,7 +176,7 @@
       "price": 153075,
       "retail_price": 213000,
       "desired_price": 160000,
-      "quantity_available": 34,
+      "quantity_available": 32,
       "image": "images/SKU-0150.webp"
     },
     {
@@ -294,10 +294,10 @@
       "name": "mút phấn phủ",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 11265,
+      "price": 5975,
       "retail_price": 21000,
       "desired_price": 12000,
-      "quantity_available": 8,
+      "quantity_available": 108,
       "image": "images/SKU-0156.webp"
     },
     {
@@ -418,7 +418,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 21,
+      "quantity_available": 20,
       "image": "images/SKU-0179.jpg"
     },
     {

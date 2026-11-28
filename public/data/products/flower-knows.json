@@ -22,7 +22,7 @@
       "price": 7850,
       "retail_price": 14000,
       "desired_price": 10000,
-      "quantity_available": 24,
+      "quantity_available": 22,
       "image": "images/SKU-0471.webp"
     },
     {
@@ -33,7 +33,7 @@
       "price": 10000,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 25,
+      "quantity_available": 24,
       "image": "images/SKU-0073.jpg"
     },
     {
@@ -66,7 +66,7 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 72,
+      "quantity_available": 71,
       "image": "images/SKU-0470.webp"
     },
     {
@@ -88,7 +88,7 @@
       "price": 4727,
       "retail_price": 10000,
       "desired_price": 7000,
-      "quantity_available": 117,
+      "quantity_available": 115,
       "image": "images/SKU-0447.jpg"
     },
     {
@@ -96,10 +96,10 @@
       "name": "mút đôi",
       "warehouse": "FK",
       "collection": "Flower Knows",
-      "price": 4985,
+      "price": 3823,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 56,
+      "quantity_available": 154,
       "image": "images/SKU-0057.webp"
     },
     {
@@ -121,7 +121,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 91,
+      "quantity_available": 90,
       "image": "images/SKU-0072.webp"
     },
     {
@@ -154,7 +154,7 @@
       "price": 39250,
       "retail_price": 62000,
       "desired_price": 45000,
-      "quantity_available": 16,
+      "quantity_available": 15,
       "image": null
     }
   ]

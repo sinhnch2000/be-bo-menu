@@ -11,7 +11,7 @@
       "price": 6058,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 28,
+      "quantity_available": 26,
       "image": "images/SKU-0439.jpg"
     },
     {
@@ -66,7 +66,7 @@
       "price": 148936,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 39,
+      "quantity_available": 37,
       "image": "images/SKU-0418.jpg"
     },
     {
@@ -99,7 +99,7 @@
       "price": 167844,
       "retail_price": 235000,
       "desired_price": 170000,
-      "quantity_available": 39,
+      "quantity_available": 38,
       "image": "images/SKU-0419.jpg"
     },
     {
@@ -154,7 +154,7 @@
       "price": 55510,
       "retail_price": 110000,
       "desired_price": 71000,
-      "quantity_available": 50,
+      "quantity_available": 48,
       "image": "images/SKU-0430.jpg"
     },
     {
@@ -175,8 +175,8 @@
       "collection": "snow",
       "price": 7850,
       "retail_price": 17000,
-      "desired_price": 10000,
-      "quantity_available": 15,
+      "desired_price": 12000,
+      "quantity_available": 14,
       "image": "images/SKU-0424.jpg"
     },
     {
@@ -184,10 +184,10 @@
       "name": "kẹp xanh",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 7850,
+      "price": 7220,
       "retail_price": 15000,
-      "desired_price": 10000,
-      "quantity_available": 13,
+      "desired_price": 12000,
+      "quantity_available": 113,
       "image": "images/SKU-0423.jpg"
     },
     {
@@ -251,9 +251,9 @@
       "warehouse": "FK",
       "collection": "snow",
       "price": 208974,
-      "retail_price": 325000,
-      "desired_price": 235000,
-      "quantity_available": 63,
+      "retail_price": 310000,
+      "desired_price": 225000,
+      "quantity_available": 62,
       "image": "images/SKU-0404.jpg"
     },
     {
@@ -273,8 +273,8 @@
       "warehouse": "FK",
       "collection": "snow",
       "price": 219683,
-      "retail_price": 325000,
-      "desired_price": 235000,
+      "retail_price": 315000,
+      "desired_price": 230000,
       "quantity_available": 20,
       "image": "images/SKU-0405.jpg"
     },
@@ -295,9 +295,9 @@
       "warehouse": "FK",
       "collection": "snow",
       "price": 92867,
-      "retail_price": 165000,
-      "desired_price": 120000,
-      "quantity_available": 43,
+      "retail_price": 145000,
+      "desired_price": 105000,
+      "quantity_available": 41,
       "image": "images/SKU-0421.jpg"
     },
     {
@@ -306,8 +306,8 @@
       "warehouse": "FK",
       "collection": "snow",
       "price": 93873,
-      "retail_price": 165000,
-      "desired_price": 120000,
+      "retail_price": 145000,
+      "desired_price": 105000,
       "quantity_available": 31,
       "image": "images/SKU-0422.jpg"
     },
