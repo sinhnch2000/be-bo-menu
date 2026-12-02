@@ -30,10 +30,10 @@
       "name": "gương hồng",
       "warehouse": "FK",
       "collection": "cupid",
-      "price": 275946,
+      "price": 258465,
       "retail_price": 385000,
       "desired_price": 280000,
-      "quantity_available": 4,
+      "quantity_available": 6,
       "image": "images/SKU-0038.webp"
     },
     {
@@ -121,7 +121,7 @@
       "price": 229512,
       "retail_price": 354000,
       "desired_price": 260000,
-      "quantity_available": 22,
+      "quantity_available": 21,
       "image": "images/SKU-0106.webp"
     },
     {
@@ -162,10 +162,10 @@
       "name": "phấn phủ hồng",
       "warehouse": "FK",
       "collection": "cupid",
-      "price": 260000,
+      "price": 221485,
       "retail_price": 360000,
       "desired_price": 260000,
-      "quantity_available": 0,
+      "quantity_available": 1,
       "image": null
     },
     {
@@ -195,10 +195,10 @@
       "name": "son 06",
       "warehouse": "FK",
       "collection": "cupid",
-      "price": 121675,
+      "price": 121418,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 11,
+      "quantity_available": 13,
       "image": "images/SKU-0199.webp"
     },
     {

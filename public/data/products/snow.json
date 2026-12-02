@@ -1,7 +1,7 @@
 {
   "collection": "snow",
   "slug": "snow",
-  "count": 41,
+  "count": 42,
   "items": [
     {
       "id": "SKU-0439",
@@ -11,7 +11,7 @@
       "price": 6058,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 26,
+      "quantity_available": 25,
       "image": "images/SKU-0439.jpg"
     },
     {
@@ -66,7 +66,7 @@
       "price": 148936,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 34,
+      "quantity_available": 35,
       "image": "images/SKU-0418.jpg"
     },
     {
@@ -132,7 +132,7 @@
       "price": 131142,
       "retail_price": 195000,
       "desired_price": 140000,
-      "quantity_available": 27,
+      "quantity_available": 26,
       "image": "images/SKU-0416.jpg"
     },
     {
@@ -176,7 +176,7 @@
       "price": 7225,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 111,
+      "quantity_available": 110,
       "image": "images/SKU-0424.jpg"
     },
     {
@@ -187,7 +187,7 @@
       "price": 7220,
       "retail_price": 15000,
       "desired_price": 12000,
-      "quantity_available": 112,
+      "quantity_available": 111,
       "image": "images/SKU-0423.jpg"
     },
     {
@@ -220,7 +220,7 @@
       "price": 149150,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 12,
+      "quantity_available": 11,
       "image": "images/SKU-0409.jpg"
     },
     {
@@ -228,10 +228,10 @@
       "name": "má 04",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 150567,
+      "price": 148933,
       "retail_price": 225000,
       "desired_price": 160000,
-      "quantity_available": 5,
+      "quantity_available": 6,
       "image": "images/SKU-0410.jpg"
     },
     {
@@ -250,10 +250,10 @@
       "name": "mắt 01",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 208974,
+      "price": 209137,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 61,
+      "quantity_available": 62,
       "image": "images/SKU-0404.jpg"
     },
     {
@@ -272,10 +272,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 219683,
+      "price": 219615,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 18,
+      "quantity_available": 20,
       "image": "images/SKU-0405.jpg"
     },
     {
@@ -297,7 +297,7 @@
       "price": 92867,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 37,
+      "quantity_available": 38,
       "image": "images/SKU-0421.jpg"
     },
     {
@@ -396,7 +396,7 @@
       "price": 125600,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 10,
+      "quantity_available": 9,
       "image": "images/SKU-0400.jpg"
     },
     {
@@ -440,7 +440,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 33,
+      "quantity_available": 31,
       "image": "images/SKU-0445.jpg"
     },
     {
@@ -453,6 +453,17 @@
       "desired_price": 15000,
       "quantity_available": 32,
       "image": "images/SKU-0446.jpg"
+    },
+    {
+      "id": "SKU-0506",
+      "name": "vỏ phấn phủ",
+      "warehouse": "FK",
+      "collection": "snow",
+      "price": 1,
+      "retail_price": 1000,
+      "desired_price": 1,
+      "quantity_available": 1,
+      "image": null
     }
   ]
 }

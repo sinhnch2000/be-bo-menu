@@ -176,7 +176,7 @@
       "price": 153075,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 29,
+      "quantity_available": 28,
       "image": "images/SKU-0084.webp"
     },
     {
@@ -239,10 +239,10 @@
       "name": "phủ hồng",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 235000,
+      "price": 230020,
       "retail_price": 365000,
       "desired_price": 265000,
-      "quantity_available": 2,
+      "quantity_available": 3,
       "image": "images/SKU-0099.webp"
     },
     {

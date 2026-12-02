@@ -66,7 +66,7 @@
       "price": 285000,
       "retail_price": 395000,
       "desired_price": 285000,
-      "quantity_available": 1,
+      "quantity_available": 0,
       "image": "images/SKU-0040.webp"
     },
     {
@@ -132,7 +132,7 @@
       "price": 129442,
       "retail_price": 206000,
       "desired_price": 150000,
-      "quantity_available": 36,
+      "quantity_available": 35,
       "image": "images/SKU-0006.webp"
     },
     {
@@ -176,7 +176,7 @@
       "price": 8295,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 22,
+      "quantity_available": 23,
       "image": "images/SKU-0071.webp"
     },
     {
@@ -239,10 +239,10 @@
       "name": "mắt 01",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 192963,
+      "price": 186979,
       "retail_price": 320000,
       "desired_price": 230000,
-      "quantity_available": 4,
+      "quantity_available": 7,
       "image": "images/SKU-0104.webp"
     },
     {
@@ -250,10 +250,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 162875,
+      "price": 164334,
       "retail_price": 280000,
       "desired_price": 200000,
-      "quantity_available": 0,
+      "quantity_available": 3,
       "image": "images/SKU-0103.webp"
     },
     {
@@ -264,7 +264,7 @@
       "price": 231764,
       "retail_price": 336000,
       "desired_price": 240000,
-      "quantity_available": 19,
+      "quantity_available": 18,
       "image": "images/SKU-0028.webp"
     },
     {
@@ -360,7 +360,7 @@
       "name": "son 05 ",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 122915,
+      "price": 122662,
       "retail_price": 190000,
       "desired_price": 135000,
       "quantity_available": 47,

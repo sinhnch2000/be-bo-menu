@@ -88,7 +88,7 @@
       "price": 117251,
       "retail_price": 206000,
       "desired_price": 150000,
-      "quantity_available": 36,
+      "quantity_available": 35,
       "image": "images/SKU-0193.webp"
     },
     {
@@ -198,7 +198,7 @@
       "price": 153075,
       "retail_price": 213000,
       "desired_price": 155000,
-      "quantity_available": 7,
+      "quantity_available": 6,
       "image": "images/SKU-0187.webp"
     },
     {
@@ -228,10 +228,10 @@
       "name": "mắt 01",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 180411,
+      "price": 189000,
       "retail_price": 275000,
       "desired_price": 200000,
-      "quantity_available": 0,
+      "quantity_available": 3,
       "image": "images/SKU-0161.webp"
     },
     {
@@ -239,10 +239,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 185974,
+      "price": 185980,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 4,
+      "quantity_available": 5,
       "image": "images/SKU-0151.webp"
     },
     {
@@ -250,10 +250,10 @@
       "name": "mắt 03",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 202092.3,
+      "price": 196000,
       "retail_price": 316000,
       "desired_price": 230000,
-      "quantity_available": 0,
+      "quantity_available": 1,
       "image": "images/SKU-0186.webp"
     },
     {
@@ -297,7 +297,7 @@
       "price": 5975,
       "retail_price": 21000,
       "desired_price": 12000,
-      "quantity_available": 108,
+      "quantity_available": 107,
       "image": "images/SKU-0156.webp"
     },
     {
@@ -363,7 +363,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 18,
+      "quantity_available": 19,
       "image": "images/SKU-0149.webp"
     },
     {
@@ -418,7 +418,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 20,
+      "quantity_available": 19,
       "image": "images/SKU-0179.jpg"
     },
     {

@@ -151,10 +151,10 @@
       "name": "má 03",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 155000,
+      "price": 148334,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 1,
+      "quantity_available": 3,
       "image": "images/SKU-0034.webp"
     },
     {
@@ -173,10 +173,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 186869,
+      "price": 189522,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 3,
+      "quantity_available": 5,
       "image": "images/SKU-0018.webp"
     },
     {
@@ -206,10 +206,10 @@
       "name": "móc khoá mini",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 45000,
+      "price": 40000,
       "retail_price": 63000,
       "desired_price": 45000,
-      "quantity_available": 0,
+      "quantity_available": 2,
       "image": "images/SKU-0077.webp"
     },
     {
@@ -272,10 +272,10 @@
       "name": "son 05",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 135000,
+      "price": 120000,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 0,
+      "quantity_available": 2,
       "image": "images/SKU-0017.webp"
     },
     {
