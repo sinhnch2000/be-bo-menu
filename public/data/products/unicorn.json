@@ -44,7 +44,7 @@
       "price": 41000,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 12,
+      "quantity_available": 11,
       "image": "images/SKU-0195.jpg"
     },
     {
@@ -86,8 +86,8 @@
       "warehouse": "FK",
       "collection": "unicorn",
       "price": 117251,
-      "retail_price": 206000,
-      "desired_price": 150000,
+      "retail_price": 192000,
+      "desired_price": 140000,
       "quantity_available": 34,
       "image": "images/SKU-0193.webp"
     },
