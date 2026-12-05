@@ -33,7 +33,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 88,
+      "quantity_available": 87,
       "image": "images/SKU-0178.jpg"
     },
     {
@@ -198,7 +198,7 @@
       "price": 153075,
       "retail_price": 213000,
       "desired_price": 155000,
-      "quantity_available": 4,
+      "quantity_available": 3,
       "image": "images/SKU-0187.webp"
     },
     {
@@ -286,7 +286,7 @@
       "price": 115000,
       "retail_price": 160000,
       "desired_price": 115000,
-      "quantity_available": 10,
+      "quantity_available": 11,
       "image": "images/SKU-0167.webp"
     },
     {
@@ -418,7 +418,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 19,
+      "quantity_available": 18,
       "image": "images/SKU-0179.jpg"
     },
     {
