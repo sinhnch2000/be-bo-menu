@@ -20,7 +20,7 @@
       "warehouse": "FK",
       "collection": "kỷ niệm 10",
       "price": 255125,
-      "retail_price": 290000,
+      "retail_price": 299000,
       "desired_price": 260000,
       "quantity_available": 6,
       "image": null
@@ -42,7 +42,7 @@
       "warehouse": "FK",
       "collection": "kỷ niệm 10",
       "price": 255125,
-      "retail_price": 290000,
+      "retail_price": 299000,
       "desired_price": 260000,
       "quantity_available": 1,
       "image": null

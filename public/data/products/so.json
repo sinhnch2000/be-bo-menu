@@ -108,7 +108,7 @@
       "warehouse": "FK",
       "collection": "sò",
       "price": 137375,
-      "retail_price": 0,
+      "retail_price": 205000,
       "desired_price": 150000,
       "quantity_available": 17,
       "image": "images/SKU-0450.webp"
@@ -154,7 +154,7 @@
       "price": 153038,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 27,
+      "quantity_available": 26,
       "image": "images/SKU-0116.jpg"
     },
     {
@@ -209,7 +209,7 @@
       "price": 192841,
       "retail_price": 267000,
       "desired_price": 195000,
-      "quantity_available": 4,
+      "quantity_available": 5,
       "image": "images/SKU-0019.webp"
     },
     {
