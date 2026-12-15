@@ -30,10 +30,10 @@
       "name": "cọ má hồng",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 43184,
+      "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 33,
+      "quantity_available": 132,
       "image": "images/SKU-0426.jpg"
     },
     {
@@ -41,10 +41,10 @@
       "name": "cọ má xanh",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 39243,
+      "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 21,
+      "quantity_available": 118,
       "image": "images/SKU-0425.jpg"
     },
     {
@@ -63,10 +63,10 @@
       "name": "gương hồng",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 148936,
+      "price": 144381,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 17,
+      "quantity_available": 68,
       "image": "images/SKU-0418.jpg"
     },
     {
@@ -85,10 +85,10 @@
       "name": "gương xanh",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 149116,
+      "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 9,
+      "quantity_available": 59,
       "image": "images/SKU-0420.jpg"
     },
     {
@@ -253,7 +253,7 @@
       "price": 209137,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 44,
+      "quantity_available": 43,
       "image": "images/SKU-0404.jpg"
     },
     {
@@ -275,7 +275,7 @@
       "price": 219615,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 17,
+      "quantity_available": 16,
       "image": "images/SKU-0405.jpg"
     },
     {
@@ -407,7 +407,7 @@
       "price": 125600,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 4,
+      "quantity_available": 3,
       "image": "images/SKU-0401.jpg"
     },
     {
