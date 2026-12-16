@@ -151,10 +151,10 @@
       "name": "má 03",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 148334,
+      "price": 145834,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 2,
+      "quantity_available": 7,
       "image": "images/SKU-0034.webp"
     },
     {
@@ -209,7 +209,7 @@
       "price": 40000,
       "retail_price": 63000,
       "desired_price": 45000,
-      "quantity_available": 2,
+      "quantity_available": 8,
       "image": "images/SKU-0077.webp"
     },
     {
@@ -272,10 +272,10 @@
       "name": "son 05",
       "warehouse": "FK",
       "collection": "gấu",
-      "price": 120000,
+      "price": 127500,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 2,
+      "quantity_available": 8,
       "image": "images/SKU-0017.webp"
     },
     {
