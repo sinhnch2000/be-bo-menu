@@ -33,7 +33,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 67,
+      "quantity_available": 66,
       "image": "images/SKU-0178.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "price": 117251,
       "retail_price": 192000,
       "desired_price": 140000,
-      "quantity_available": 27,
+      "quantity_available": 26,
       "image": "images/SKU-0193.webp"
     },
     {
@@ -297,7 +297,7 @@
       "price": 5975,
       "retail_price": 21000,
       "desired_price": 12000,
-      "quantity_available": 105,
+      "quantity_available": 104,
       "image": "images/SKU-0156.webp"
     },
     {
