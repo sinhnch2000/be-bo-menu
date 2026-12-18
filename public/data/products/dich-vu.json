@@ -20,9 +20,9 @@
       "warehouse": "FK",
       "collection": "Dịch vụ",
       "price": 1000,
-      "retail_price": 5000,
+      "retail_price": 10000,
       "desired_price": 1000,
-      "quantity_available": 35,
+      "quantity_available": 34,
       "image": "images/SKU-0440.jpg"
     }
   ]
