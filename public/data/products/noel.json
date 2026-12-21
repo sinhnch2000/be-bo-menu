@@ -1,7 +1,7 @@
 {
   "collection": "noel",
   "slug": "noel",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "SKU-0062",
@@ -24,6 +24,17 @@
       "desired_price": 700000,
       "quantity_available": 0,
       "image": "images/SKU-0061.webp"
+    },
+    {
+      "id": "SKU-0507",
+      "name": "gương gấu nâu",
+      "warehouse": "FK",
+      "collection": "noel",
+      "price": 142740,
+      "retail_price": 199000,
+      "desired_price": 145000,
+      "quantity_available": 0,
+      "image": null
     },
     {
       "id": "SKU-0064",
