@@ -176,7 +176,7 @@
       "price": 153075,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 13,
+      "quantity_available": 12,
       "image": "images/SKU-0150.webp"
     },
     {
@@ -239,10 +239,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 185980,
+      "price": 196820,
       "retail_price": 295000,
       "desired_price": 215000,
-      "quantity_available": 3,
+      "quantity_available": 20,
       "image": "images/SKU-0151.webp"
     },
     {
@@ -349,10 +349,10 @@
       "name": "phủ trắng",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 215875,
+      "price": 210387,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 5,
+      "quantity_available": 7,
       "image": "images/SKU-0164.webp"
     },
     {

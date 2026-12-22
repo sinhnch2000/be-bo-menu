@@ -10,6 +10,7 @@
   "SKU-0019": "images/SKU-0019.webp",
   "SKU-0021": "images/SKU-0021.jpg",
   "SKU-0023": "images/SKU-0023.jpg",
+  "SKU-0024": "images/SKU-0024.webp",
   "SKU-0027": "images/SKU-0027.webp",
   "SKU-0028": "images/SKU-0028.webp",
   "SKU-0029": "images/SKU-0029.jpg",
@@ -177,9 +178,9 @@
   "SKU-0415": "images/SKU-0415.jpg",
   "SKU-0416": "images/SKU-0416.jpg",
   "SKU-0417": "images/SKU-0417.jpg",
-  "SKU-0418": "images/SKU-0418.jpg",
-  "SKU-0419": "images/SKU-0419.jpg",
-  "SKU-0420": "images/SKU-0420.jpg",
+  "SKU-0418": "images/SKU-0418.webp",
+  "SKU-0419": "images/SKU-0419.webp",
+  "SKU-0420": "images/SKU-0420.webp",
   "SKU-0421": "images/SKU-0421.jpg",
   "SKU-0422": "images/SKU-0422.jpg",
   "SKU-0423": "images/SKU-0423.jpg",
@@ -208,6 +209,7 @@
   "SKU-0469": "images/SKU-0469.webp",
   "SKU-0470": "images/SKU-0470.webp",
   "SKU-0471": "images/SKU-0471.webp",
+  "SKU-0472": "images/SKU-0472.webp",
   "SKU-0473": "images/SKU-0473.webp",
   "SKU-0475": "images/SKU-0475.webp",
   "SKU-0476": "images/SKU-0476.webp",
@@ -221,5 +223,6 @@
   "SKU-0498": "images/SKU-0498.webp",
   "SKU-0499": "images/SKU-0499.webp",
   "SKU-0501": "images/SKU-0501.webp",
-  "SKU-0503": "images/SKU-0503.webp"
+  "SKU-0503": "images/SKU-0503.webp",
+  "SKU-0507": "images/SKU-0507.webp"
 }

@@ -33,7 +33,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 121,
+      "quantity_available": 120,
       "image": "images/SKU-0426.jpg"
     },
     {
@@ -67,7 +67,7 @@
       "retail_price": 230000,
       "desired_price": 165000,
       "quantity_available": 55,
-      "image": "images/SKU-0418.jpg"
+      "image": "images/SKU-0418.webp"
     },
     {
       "id": "SKU-0432",
@@ -89,7 +89,7 @@
       "retail_price": 220000,
       "desired_price": 160000,
       "quantity_available": 51,
-      "image": "images/SKU-0420.jpg"
+      "image": "images/SKU-0420.webp"
     },
     {
       "id": "SKU-0419",
@@ -99,8 +99,8 @@
       "price": 167844,
       "retail_price": 235000,
       "desired_price": 170000,
-      "quantity_available": 30,
-      "image": "images/SKU-0419.jpg"
+      "quantity_available": 29,
+      "image": "images/SKU-0419.webp"
     },
     {
       "id": "SKU-0415",
@@ -187,7 +187,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 97,
+      "quantity_available": 96,
       "image": "images/SKU-0423.jpg"
     },
     {
@@ -195,10 +195,10 @@
       "name": "má 01",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 149138,
+      "price": 147917,
       "retail_price": 225000,
       "desired_price": 160000,
-      "quantity_available": 7,
+      "quantity_available": 8,
       "image": "images/SKU-0407.jpg"
     },
     {
@@ -206,10 +206,10 @@
       "name": "má 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 151885,
+      "price": 141154,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 0,
+      "quantity_available": 1,
       "image": "images/SKU-0408.jpg"
     },
     {
@@ -231,7 +231,7 @@
       "price": 148933,
       "retail_price": 225000,
       "desired_price": 160000,
-      "quantity_available": 5,
+      "quantity_available": 4,
       "image": "images/SKU-0410.jpg"
     },
     {
@@ -275,7 +275,7 @@
       "price": 219615,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 15,
+      "quantity_available": 14,
       "image": "images/SKU-0405.jpg"
     },
     {
@@ -349,10 +349,10 @@
       "name": "phủ xanh",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 232000,
+      "price": 222278,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 0,
+      "quantity_available": 1,
       "image": "images/SKU-0413.jpg"
     },
     {

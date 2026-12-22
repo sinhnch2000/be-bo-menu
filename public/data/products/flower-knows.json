@@ -33,7 +33,7 @@
       "price": 10000,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 12,
+      "quantity_available": 11,
       "image": "images/SKU-0073.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "price": 4727,
       "retail_price": 10000,
       "desired_price": 7000,
-      "quantity_available": 96,
+      "quantity_available": 95,
       "image": "images/SKU-0447.jpg"
     },
     {
@@ -96,10 +96,10 @@
       "name": "mút đôi",
       "warehouse": "FK",
       "collection": "Flower Knows",
-      "price": 3823,
+      "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 116,
+      "quantity_available": 117,
       "image": "images/SKU-0057.webp"
     },
     {
@@ -155,7 +155,7 @@
       "retail_price": 62000,
       "desired_price": 45000,
       "quantity_available": 14,
-      "image": null
+      "image": "images/SKU-0472.webp"
     }
   ]
 }

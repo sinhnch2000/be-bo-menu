@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:52:31.672Z",
+  "generated_at": "2026-12-22T16:44:43.840Z",
   "count": 306,
   "items": [
     {
@@ -490,7 +490,7 @@
       "price": 10000,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 12
+      "quantity_available": 11
     },
     {
       "id": "SKU-0094",
@@ -540,17 +540,17 @@
       "price": 4727,
       "retail_price": 10000,
       "desired_price": 7000,
-      "quantity_available": 96
+      "quantity_available": 95
     },
     {
       "id": "SKU-0057",
       "name": "mút đôi",
       "warehouse": "FK",
       "collection": "Flower Knows",
-      "price": 3823,
+      "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 116
+      "quantity_available": 117
     },
     {
       "id": "SKU-0493",
@@ -1380,7 +1380,7 @@
       "price": 142740,
       "retail_price": 199000,
       "desired_price": 145000,
-      "quantity_available": 0
+      "quantity_available": 1
     },
     {
       "id": "SKU-0064",
@@ -1420,7 +1420,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 121
+      "quantity_available": 120
     },
     {
       "id": "SKU-0425",
@@ -1480,7 +1480,7 @@
       "price": 167844,
       "retail_price": 235000,
       "desired_price": 170000,
-      "quantity_available": 30
+      "quantity_available": 29
     },
     {
       "id": "SKU-0415",
@@ -1560,27 +1560,27 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 97
+      "quantity_available": 96
     },
     {
       "id": "SKU-0407",
       "name": "má 01",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 149138,
+      "price": 147917,
       "retail_price": 225000,
       "desired_price": 160000,
-      "quantity_available": 7
+      "quantity_available": 8
     },
     {
       "id": "SKU-0408",
       "name": "má 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 151885,
+      "price": 141154,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 0
+      "quantity_available": 1
     },
     {
       "id": "SKU-0409",
@@ -1600,7 +1600,7 @@
       "price": 148933,
       "retail_price": 225000,
       "desired_price": 160000,
-      "quantity_available": 5
+      "quantity_available": 4
     },
     {
       "id": "SKU-0411",
@@ -1640,7 +1640,7 @@
       "price": 219615,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 15
+      "quantity_available": 14
     },
     {
       "id": "SKU-0406",
@@ -1707,10 +1707,10 @@
       "name": "phủ xanh",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 232000,
+      "price": 222278,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 0
+      "quantity_available": 1
     },
     {
       "id": "SKU-0444",
@@ -2070,7 +2070,7 @@
       "price": 39250,
       "retail_price": 62000,
       "desired_price": 45000,
-      "quantity_available": 58
+      "quantity_available": 57
     },
     {
       "id": "SKU-0217",
@@ -2437,10 +2437,10 @@
       "name": "mắt 01",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 186979,
+      "price": 188554,
       "retail_price": 320000,
       "desired_price": 230000,
-      "quantity_available": 6
+      "quantity_available": 7
     },
     {
       "id": "SKU-0103",
@@ -2750,7 +2750,7 @@
       "price": 153075,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 13
+      "quantity_available": 12
     },
     {
       "id": "SKU-0160",
@@ -2807,10 +2807,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 185980,
+      "price": 196820,
       "retail_price": 295000,
       "desired_price": 215000,
-      "quantity_available": 3
+      "quantity_available": 20
     },
     {
       "id": "SKU-0186",
@@ -2907,10 +2907,10 @@
       "name": "phủ trắng",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 215875,
+      "price": 210387,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 5
+      "quantity_available": 7
     },
     {
       "id": "SKU-0149",

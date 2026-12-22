@@ -33,8 +33,8 @@
       "price": 142740,
       "retail_price": 199000,
       "desired_price": 145000,
-      "quantity_available": 0,
-      "image": null
+      "quantity_available": 1,
+      "image": "images/SKU-0507.webp"
     },
     {
       "id": "SKU-0064",
