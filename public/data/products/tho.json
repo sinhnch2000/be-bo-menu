@@ -30,7 +30,7 @@
       "name": "cọ má hồng",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 49757,
+      "price": 50000,
       "retail_price": 75000,
       "desired_price": 50000,
       "quantity_available": 14,
@@ -209,7 +209,7 @@
       "price": 149150,
       "retail_price": 230000,
       "desired_price": 160000,
-      "quantity_available": 21,
+      "quantity_available": 20,
       "image": "images/SKU-0142.webp"
     },
     {
@@ -363,7 +363,7 @@
       "price": 122662,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 27,
+      "quantity_available": 25,
       "image": "images/SKU-0137.webp"
     },
     {
@@ -393,7 +393,7 @@
       "name": "vial xanh",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 1,
+      "price": 803,
       "retail_price": 21000,
       "desired_price": 15000,
       "quantity_available": 1,

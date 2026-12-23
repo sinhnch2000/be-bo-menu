@@ -118,7 +118,7 @@
       "name": "kem lót xanh mini",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 36130,
+      "price": 40000,
       "retail_price": 60000,
       "desired_price": 40000,
       "quantity_available": 2,
@@ -154,7 +154,7 @@
       "price": 153038,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 23,
+      "quantity_available": 21,
       "image": "images/SKU-0116.jpg"
     },
     {
@@ -206,7 +206,7 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 192841,
+      "price": 195000,
       "retail_price": 267000,
       "desired_price": 195000,
       "quantity_available": 1,

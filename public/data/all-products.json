@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:18:42.265Z",
+  "generated_at": "2026-12-23T09:57:25.171Z",
   "count": 306,
   "items": [
     {
@@ -7,7 +7,7 @@
       "name": "gương hồng",
       "warehouse": "FK",
       "collection": "Choco",
-      "price": 169388,
+      "price": 170000,
       "retail_price": 240000,
       "desired_price": 170000,
       "quantity_available": 1
@@ -167,7 +167,7 @@
       "name": "Mắt 01 new seal nứt phấn",
       "warehouse": "FK",
       "collection": "cupid",
-      "price": 170000,
+      "price": 180000,
       "retail_price": 250000,
       "desired_price": 180000,
       "quantity_available": 1
@@ -520,7 +520,7 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 53
+      "quantity_available": 51
     },
     {
       "id": "SKU-0056",
@@ -540,7 +540,7 @@
       "price": 4727,
       "retail_price": 10000,
       "desired_price": 7000,
-      "quantity_available": 95
+      "quantity_available": 94
     },
     {
       "id": "SKU-0057",
@@ -550,7 +550,7 @@
       "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 117
+      "quantity_available": 116
     },
     {
       "id": "SKU-0493",
@@ -570,7 +570,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 73
+      "quantity_available": 72
     },
     {
       "id": "SKU-0112",
@@ -1087,7 +1087,7 @@
       "name": "gương để bàn uni móp",
       "warehouse": "FK",
       "collection": "kỷ niệm 10",
-      "price": 255125,
+      "price": 260000,
       "retail_price": 299000,
       "desired_price": 260000,
       "quantity_available": 1
@@ -1110,7 +1110,7 @@
       "price": 117750,
       "retail_price": 170000,
       "desired_price": 122000,
-      "quantity_available": 27
+      "quantity_available": 26
     },
     {
       "id": "SKU-0473",
@@ -1130,7 +1130,7 @@
       "price": 98125,
       "retail_price": 155000,
       "desired_price": 110000,
-      "quantity_available": 28
+      "quantity_available": 27
     },
     {
       "id": "SKU-0101",
@@ -1170,7 +1170,7 @@
       "price": 155038,
       "retail_price": 221000,
       "desired_price": 161000,
-      "quantity_available": 15
+      "quantity_available": 14
     },
     {
       "id": "SKU-0234",
@@ -1377,7 +1377,7 @@
       "name": "gương gấu nâu",
       "warehouse": "FK",
       "collection": "noel",
-      "price": 142740,
+      "price": 145000,
       "retail_price": 199000,
       "desired_price": 145000,
       "quantity_available": 1
@@ -1430,7 +1430,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 99
+      "quantity_available": 93
     },
     {
       "id": "SKU-0431",
@@ -1450,7 +1450,7 @@
       "price": 144381,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 55
+      "quantity_available": 53
     },
     {
       "id": "SKU-0432",
@@ -1470,7 +1470,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 51
+      "quantity_available": 48
     },
     {
       "id": "SKU-0419",
@@ -1497,7 +1497,7 @@
       "name": "highlight CW04",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 133450,
+      "price": 140000,
       "retail_price": 195000,
       "desired_price": 140000,
       "quantity_available": 2
@@ -1530,7 +1530,7 @@
       "price": 55510,
       "retail_price": 110000,
       "desired_price": 71000,
-      "quantity_available": 42
+      "quantity_available": 41
     },
     {
       "id": "SKU-0429",
@@ -1560,7 +1560,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 96
+      "quantity_available": 94
     },
     {
       "id": "SKU-0407",
@@ -1577,7 +1577,7 @@
       "name": "má 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 141154,
+      "price": 155000,
       "retail_price": 215000,
       "desired_price": 155000,
       "quantity_available": 1
@@ -1620,14 +1620,14 @@
       "price": 209137,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 30
+      "quantity_available": 29
     },
     {
       "id": "SKU-0467",
       "name": "mắt 01 móp",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 219240,
+      "price": 222000,
       "retail_price": 305000,
       "desired_price": 222000,
       "quantity_available": 1
@@ -1660,7 +1660,7 @@
       "price": 92867,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 21
+      "quantity_available": 20
     },
     {
       "id": "SKU-0422",
@@ -1717,7 +1717,7 @@
       "name": "sample",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 8479,
+      "price": 10000,
       "retail_price": 20000,
       "desired_price": 10000,
       "quantity_available": 1
@@ -1917,7 +1917,7 @@
       "name": "kem lót xanh mini",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 36130,
+      "price": 40000,
       "retail_price": 60000,
       "desired_price": 40000,
       "quantity_available": 2
@@ -1950,7 +1950,7 @@
       "price": 153038,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 23
+      "quantity_available": 21
     },
     {
       "id": "SKU-0496",
@@ -1997,7 +1997,7 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 192841,
+      "price": 195000,
       "retail_price": 267000,
       "desired_price": 195000,
       "quantity_available": 1
@@ -2160,7 +2160,7 @@
       "price": 210114,
       "retail_price": 330000,
       "desired_price": 240000,
-      "quantity_available": 45
+      "quantity_available": 44
     },
     {
       "id": "SKU-0371",
@@ -2247,7 +2247,7 @@
       "name": "cọ má hồng",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 49757,
+      "price": 50000,
       "retail_price": 75000,
       "desired_price": 50000,
       "quantity_available": 14
@@ -2410,7 +2410,7 @@
       "price": 149150,
       "retail_price": 230000,
       "desired_price": 160000,
-      "quantity_available": 21
+      "quantity_available": 20
     },
     {
       "id": "SKU-0035",
@@ -2550,7 +2550,7 @@
       "price": 122662,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 27
+      "quantity_available": 25
     },
     {
       "id": "SKU-0138",
@@ -2577,7 +2577,7 @@
       "name": "vial xanh",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 1,
+      "price": 803,
       "retail_price": 21000,
       "desired_price": 15000,
       "quantity_available": 1
@@ -2677,7 +2677,7 @@
       "name": "Gương tím box xấu",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 120000,
+      "price": 130000,
       "retail_price": 180000,
       "desired_price": 130000,
       "quantity_available": 1
@@ -2767,7 +2767,7 @@
       "name": "má 03",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 153075,
+      "price": 158000,
       "retail_price": 217000,
       "desired_price": 158000,
       "quantity_available": 1
