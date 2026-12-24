@@ -19,10 +19,10 @@
       "name": "gương để bàn dâu móp",
       "warehouse": "FK",
       "collection": "kỷ niệm 10",
-      "price": 255125,
+      "price": 215125,
       "retail_price": 299000,
-      "desired_price": 260000,
-      "quantity_available": 5,
+      "desired_price": 216000,
+      "quantity_available": 4,
       "image": null
     },
     {
@@ -88,7 +88,7 @@
       "price": 98125,
       "retail_price": 155000,
       "desired_price": 110000,
-      "quantity_available": 27,
+      "quantity_available": 26,
       "image": "images/SKU-0469.webp"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:37:56.824Z",
+  "generated_at": "2026-12-24T10:20:31.640Z",
   "count": 306,
   "items": [
     {
@@ -180,7 +180,7 @@
       "price": 229512,
       "retail_price": 354000,
       "desired_price": 260000,
-      "quantity_available": 13
+      "quantity_available": 12
     },
     {
       "id": "SKU-0497",
@@ -540,7 +540,7 @@
       "price": 4727,
       "retail_price": 10000,
       "desired_price": 7000,
-      "quantity_available": 93
+      "quantity_available": 94
     },
     {
       "id": "SKU-0057",
@@ -550,7 +550,7 @@
       "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 112
+      "quantity_available": 113
     },
     {
       "id": "SKU-0493",
@@ -570,7 +570,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 70
+      "quantity_available": 71
     },
     {
       "id": "SKU-0112",
@@ -780,7 +780,7 @@
       "price": 120000,
       "retail_price": 165000,
       "desired_price": 120000,
-      "quantity_available": 10
+      "quantity_available": 9
     },
     {
       "id": "SKU-0077",
@@ -850,7 +850,7 @@
       "price": 127500,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 7
+      "quantity_available": 6
     },
     {
       "id": "SKU-0214",
@@ -1067,10 +1067,10 @@
       "name": "gương để bàn dâu móp",
       "warehouse": "FK",
       "collection": "kỷ niệm 10",
-      "price": 255125,
+      "price": 215125,
       "retail_price": 299000,
-      "desired_price": 260000,
-      "quantity_available": 5
+      "desired_price": 216000,
+      "quantity_available": 4
     },
     {
       "id": "SKU-0479",
@@ -1130,7 +1130,7 @@
       "price": 98125,
       "retail_price": 155000,
       "desired_price": 110000,
-      "quantity_available": 27
+      "quantity_available": 26
     },
     {
       "id": "SKU-0101",
@@ -1170,7 +1170,7 @@
       "price": 155038,
       "retail_price": 221000,
       "desired_price": 161000,
-      "quantity_available": 13
+      "quantity_available": 12
     },
     {
       "id": "SKU-0234",
@@ -1430,7 +1430,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 91
+      "quantity_available": 93
     },
     {
       "id": "SKU-0431",
@@ -1470,7 +1470,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 47
+      "quantity_available": 48
     },
     {
       "id": "SKU-0419",
@@ -1500,7 +1500,7 @@
       "price": 140000,
       "retail_price": 195000,
       "desired_price": 140000,
-      "quantity_available": 2
+      "quantity_available": 1
     },
     {
       "id": "SKU-0416",
@@ -1560,7 +1560,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 92
+      "quantity_available": 93
     },
     {
       "id": "SKU-0407",
@@ -1580,7 +1580,7 @@
       "price": 155000,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 1
+      "quantity_available": 0
     },
     {
       "id": "SKU-0409",
@@ -1590,7 +1590,7 @@
       "price": 149150,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 2
+      "quantity_available": 1
     },
     {
       "id": "SKU-0410",
@@ -1640,7 +1640,7 @@
       "price": 219615,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 14
+      "quantity_available": 13
     },
     {
       "id": "SKU-0406",
@@ -1730,7 +1730,7 @@
       "price": 125600,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 12
+      "quantity_available": 11
     },
     {
       "id": "SKU-0399",
@@ -1810,7 +1810,7 @@
       "price": 1,
       "retail_price": 1000,
       "desired_price": 1,
-      "quantity_available": 1
+      "quantity_available": 0
     },
     {
       "id": "SKU-0466",
@@ -2070,7 +2070,7 @@
       "price": 39250,
       "retail_price": 62000,
       "desired_price": 45000,
-      "quantity_available": 57
+      "quantity_available": 56
     },
     {
       "id": "SKU-0217",
@@ -2160,7 +2160,7 @@
       "price": 210114,
       "retail_price": 330000,
       "desired_price": 240000,
-      "quantity_available": 41
+      "quantity_available": 42
     },
     {
       "id": "SKU-0371",
@@ -2180,7 +2180,7 @@
       "price": 129525,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 10
+      "quantity_available": 9
     },
     {
       "id": "SKU-0370",
@@ -2380,7 +2380,7 @@
       "price": 8295,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 15
+      "quantity_available": 16
     },
     {
       "id": "SKU-0133",
@@ -2550,7 +2550,7 @@
       "price": 122662,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 23
+      "quantity_available": 24
     },
     {
       "id": "SKU-0138",
@@ -2690,7 +2690,7 @@
       "price": 131755,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 15
+      "quantity_available": 14
     },
     {
       "id": "SKU-0153",
@@ -2750,7 +2750,7 @@
       "price": 153075,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 12
+      "quantity_available": 9
     },
     {
       "id": "SKU-0160",
@@ -2890,7 +2890,7 @@
       "price": 227341,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 26
+      "quantity_available": 25
     },
     {
       "id": "SKU-0190",
@@ -2920,7 +2920,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 11
+      "quantity_available": 10
     },
     {
       "id": "SKU-0180",
