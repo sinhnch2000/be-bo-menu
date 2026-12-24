@@ -11,7 +11,7 @@
       "price": 6058,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 8,
+      "quantity_available": 9,
       "image": "images/SKU-0439.jpg"
     },
     {
@@ -22,7 +22,7 @@
       "price": 2007,
       "retail_price": 45000,
       "desired_price": 30000,
-      "quantity_available": 7,
+      "quantity_available": 6,
       "image": null
     },
     {
@@ -176,7 +176,7 @@
       "price": 7225,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 92,
+      "quantity_available": 93,
       "image": "images/SKU-0424.jpg"
     },
     {
@@ -187,7 +187,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 93,
+      "quantity_available": 94,
       "image": "images/SKU-0423.jpg"
     },
     {
@@ -460,8 +460,8 @@
       "warehouse": "FK",
       "collection": "snow",
       "price": 1,
-      "retail_price": 1000,
-      "desired_price": 1,
+      "retail_price": 275000,
+      "desired_price": 200000,
       "quantity_available": 0,
       "image": null
     }
