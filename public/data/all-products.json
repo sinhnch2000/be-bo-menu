@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:34:58.471Z",
+  "generated_at": "2026-12-27T19:45:42.068Z",
   "count": 305,
   "items": [
     {
@@ -520,7 +520,7 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 45
+      "quantity_available": 46
     },
     {
       "id": "SKU-0447",
@@ -1410,7 +1410,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 116
+      "quantity_available": 117
     },
     {
       "id": "SKU-0425",
@@ -1440,7 +1440,7 @@
       "price": 144381,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 49
+      "quantity_available": 50
     },
     {
       "id": "SKU-0432",
@@ -1540,7 +1540,7 @@
       "price": 7225,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 90
+      "quantity_available": 91
     },
     {
       "id": "SKU-0423",
@@ -1610,7 +1610,7 @@
       "price": 209137,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 27
+      "quantity_available": 28
     },
     {
       "id": "SKU-0467",
@@ -1690,7 +1690,7 @@
       "price": 241865,
       "retail_price": 335000,
       "desired_price": 245000,
-      "quantity_available": 24
+      "quantity_available": 23
     },
     {
       "id": "SKU-0413",
@@ -1790,7 +1790,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 28
+      "quantity_available": 27
     },
     {
       "id": "SKU-0506",
@@ -2130,7 +2130,7 @@
       "price": 211950,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 17
+      "quantity_available": 16
     },
     {
       "id": "SKU-0097",
@@ -2240,7 +2240,7 @@
       "price": 50000,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 13
+      "quantity_available": 14
     },
     {
       "id": "SKU-0046",
