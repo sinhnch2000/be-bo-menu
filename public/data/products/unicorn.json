@@ -11,7 +11,7 @@
       "price": 20183,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 4,
+      "quantity_available": 3,
       "image": "images/SKU-0158.webp"
     },
     {
@@ -33,7 +33,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 58,
+      "quantity_available": 57,
       "image": "images/SKU-0178.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "price": 41000,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 8,
+      "quantity_available": 6,
       "image": "images/SKU-0195.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "price": 117251,
       "retail_price": 192000,
       "desired_price": 140000,
-      "quantity_available": 15,
+      "quantity_available": 13,
       "image": "images/SKU-0193.webp"
     },
     {
@@ -242,7 +242,7 @@
       "price": 196820,
       "retail_price": 295000,
       "desired_price": 215000,
-      "quantity_available": 17,
+      "quantity_available": 15,
       "image": "images/SKU-0151.webp"
     },
     {
