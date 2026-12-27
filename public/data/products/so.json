@@ -96,10 +96,10 @@
       "name": "Kem lót hồng mini",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 40000,
+      "price": 32640,
       "retail_price": 60000,
       "desired_price": 40000,
-      "quantity_available": 3,
+      "quantity_available": 27,
       "image": "images/SKU-0136.webp"
     },
     {
@@ -118,10 +118,10 @@
       "name": "kem lót xanh mini",
       "warehouse": "FK",
       "collection": "sò",
-      "price": 40000,
+      "price": 32824,
       "retail_price": 60000,
       "desired_price": 40000,
-      "quantity_available": 2,
+      "quantity_available": 15,
       "image": "images/SKU-0368.jpg"
     },
     {
@@ -220,7 +220,7 @@
       "price": 157800,
       "retail_price": 217000,
       "desired_price": 157800,
-      "quantity_available": 2,
+      "quantity_available": 1,
       "image": "images/SKU-0266.webp"
     },
     {

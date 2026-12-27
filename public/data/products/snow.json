@@ -44,7 +44,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 85,
+      "quantity_available": 83,
       "image": "images/SKU-0425.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 43,
+      "quantity_available": 42,
       "image": "images/SKU-0420.webp"
     },
     {
@@ -140,10 +140,10 @@
       "name": "highlight SW01",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 129525,
+      "price": 121594,
       "retail_price": 195000,
       "desired_price": 140000,
-      "quantity_available": 10,
+      "quantity_available": 40,
       "image": "images/SKU-0414.jpg"
     },
     {
@@ -176,7 +176,7 @@
       "price": 7225,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 89,
+      "quantity_available": 90,
       "image": "images/SKU-0424.jpg"
     },
     {
@@ -253,7 +253,7 @@
       "price": 209137,
       "retail_price": 310000,
       "desired_price": 225000,
-      "quantity_available": 28,
+      "quantity_available": 27,
       "image": "images/SKU-0404.jpg"
     },
     {
@@ -308,7 +308,7 @@
       "price": 93873,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 22,
+      "quantity_available": 21,
       "image": "images/SKU-0422.jpg"
     },
     {
@@ -371,10 +371,10 @@
       "name": "son 01",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 125600,
+      "price": 123966,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 9,
+      "quantity_available": 23,
       "image": "images/SKU-0398.jpg"
     },
     {
