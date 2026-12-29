@@ -30,10 +30,10 @@
       "name": "cọ mắt",
       "warehouse": "FK",
       "collection": "Flower Knows",
-      "price": 10000,
+      "price": 7325,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 6,
+      "quantity_available": 105,
       "image": "images/SKU-0073.webp"
     },
     {
@@ -66,7 +66,7 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 46,
+      "quantity_available": 43,
       "image": "images/SKU-0470.webp"
     },
     {
@@ -88,7 +88,7 @@
       "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 105,
+      "quantity_available": 93,
       "image": "images/SKU-0057.webp"
     },
     {
@@ -110,7 +110,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 68,
+      "quantity_available": 66,
       "image": "images/SKU-0072.webp"
     },
     {
@@ -143,7 +143,7 @@
       "price": 39250,
       "retail_price": 62000,
       "desired_price": 45000,
-      "quantity_available": 14,
+      "quantity_available": 13,
       "image": "images/SKU-0472.webp"
     }
   ]

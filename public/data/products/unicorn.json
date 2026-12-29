@@ -33,7 +33,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 53,
+      "quantity_available": 51,
       "image": "images/SKU-0178.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "price": 41000,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 6,
+      "quantity_available": 5,
       "image": "images/SKU-0195.jpg"
     },
     {
@@ -85,10 +85,10 @@
       "name": "gương tím",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 117251,
+      "price": 122309,
       "retail_price": 192000,
       "desired_price": 140000,
-      "quantity_available": 13,
+      "quantity_available": 111,
       "image": "images/SKU-0193.webp"
     },
     {
@@ -110,7 +110,7 @@
       "price": 131755,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 14,
+      "quantity_available": 13,
       "image": "images/SKU-0162.webp"
     },
     {
@@ -231,7 +231,7 @@
       "price": 198250,
       "retail_price": 275000,
       "desired_price": 205000,
-      "quantity_available": 50,
+      "quantity_available": 49,
       "image": "images/SKU-0161.webp"
     },
     {
@@ -242,7 +242,7 @@
       "price": 194870,
       "retail_price": 295000,
       "desired_price": 200000,
-      "quantity_available": 64,
+      "quantity_available": 61,
       "image": "images/SKU-0151.webp"
     },
     {
@@ -308,7 +308,7 @@
       "price": 276452,
       "retail_price": 410000,
       "desired_price": 300000,
-      "quantity_available": 1,
+      "quantity_available": 0,
       "image": "images/SKU-0191.webp"
     },
     {
@@ -330,7 +330,7 @@
       "price": 227341,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 24,
+      "quantity_available": 22,
       "image": "images/SKU-0152.jpg"
     },
     {
@@ -363,7 +363,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 10,
+      "quantity_available": 9,
       "image": "images/SKU-0149.webp"
     },
     {
@@ -407,7 +407,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 12,
+      "quantity_available": 10,
       "image": "images/SKU-0182.webp"
     },
     {
@@ -418,7 +418,7 @@
       "price": 122915,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 11,
+      "quantity_available": 9,
       "image": "images/SKU-0179.jpg"
     },
     {
