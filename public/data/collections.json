@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:07:41.284Z",
+  "generated_at": "2026-12-30T21:22:29.257Z",
   "collections": [
     {
       "name": "Choco",
@@ -16,6 +16,10 @@
     {
       "name": "Dịch vụ",
       "slug": "dich-vu"
+    },
+    {
+      "name": "Dior",
+      "slug": "dior"
     },
     {
       "name": "fairy",
@@ -88,6 +92,10 @@
     {
       "name": "unicorn v2",
       "slug": "unicorn-v2"
+    },
+    {
+      "name": "YSL",
+      "slug": "ysl"
     }
   ],
   "excluded": [

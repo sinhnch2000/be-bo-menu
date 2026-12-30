@@ -1,7 +1,7 @@
 {
   "collection": "snow",
   "slug": "snow",
-  "count": 42,
+  "count": 44,
   "items": [
     {
       "id": "SKU-0439",
@@ -11,7 +11,7 @@
       "price": 6058,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 6,
+      "quantity_available": 4,
       "image": "images/SKU-0439.jpg"
     },
     {
@@ -33,7 +33,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 115,
+      "quantity_available": 113,
       "image": "images/SKU-0426.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 78,
+      "quantity_available": 75,
       "image": "images/SKU-0425.jpg"
     },
     {
@@ -66,7 +66,7 @@
       "price": 144381,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 48,
+      "quantity_available": 47,
       "image": "images/SKU-0418.webp"
     },
     {
@@ -88,7 +88,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 41,
+      "quantity_available": 40,
       "image": "images/SKU-0420.webp"
     },
     {
@@ -136,6 +136,17 @@
       "image": "images/SKU-0416.jpg"
     },
     {
+      "id": "SKU-0522",
+      "name": "highlight PK03 mini",
+      "warehouse": "FK",
+      "collection": "snow",
+      "price": 39950,
+      "retail_price": 192000,
+      "desired_price": 140000,
+      "quantity_available": 0,
+      "image": null
+    },
+    {
       "id": "SKU-0414",
       "name": "highlight SW01",
       "warehouse": "FK",
@@ -143,8 +154,19 @@
       "price": 121594,
       "retail_price": 195000,
       "desired_price": 140000,
-      "quantity_available": 40,
+      "quantity_available": 39,
       "image": "images/SKU-0414.jpg"
+    },
+    {
+      "id": "SKU-0521",
+      "name": "highlight SW01 mini",
+      "warehouse": "FK",
+      "collection": "snow",
+      "price": 39950,
+      "retail_price": 55000,
+      "desired_price": 39950,
+      "quantity_available": 0,
+      "image": null
     },
     {
       "id": "SKU-0430",
@@ -154,7 +176,7 @@
       "price": 55510,
       "retail_price": 110000,
       "desired_price": 71000,
-      "quantity_available": 42,
+      "quantity_available": 41,
       "image": "images/SKU-0430.jpg"
     },
     {
@@ -187,7 +209,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 92,
+      "quantity_available": 91,
       "image": "images/SKU-0423.jpg"
     },
     {
@@ -272,10 +294,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 209281,
+      "price": 209102,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 52,
+      "quantity_available": 53,
       "image": "images/SKU-0405.jpg"
     },
     {
@@ -308,7 +330,7 @@
       "price": 93873,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 21,
+      "quantity_available": 20,
       "image": "images/SKU-0422.jpg"
     },
     {
@@ -374,7 +396,7 @@
       "price": 123499,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 36,
+      "quantity_available": 34,
       "image": "images/SKU-0398.jpg"
     },
     {
@@ -440,7 +462,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 25,
+      "quantity_available": 24,
       "image": "images/SKU-0445.jpg"
     },
     {
@@ -451,7 +473,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 27,
+      "quantity_available": 26,
       "image": "images/SKU-0446.jpg"
     },
     {

@@ -1,7 +1,7 @@
 {
   "collection": "Flower Knows",
   "slug": "flower-knows",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "id": "SKU-0059",
@@ -22,7 +22,7 @@
       "price": 7850,
       "retail_price": 14000,
       "desired_price": 10000,
-      "quantity_available": 13,
+      "quantity_available": 12,
       "image": "images/SKU-0471.webp"
     },
     {
@@ -33,7 +33,7 @@
       "price": 7325,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 106,
+      "quantity_available": 104,
       "image": "images/SKU-0073.webp"
     },
     {
@@ -54,7 +54,7 @@
       "collection": "Flower Knows",
       "price": 90850,
       "retail_price": 150000,
-      "desired_price": 110000,
+      "desired_price": 127840,
       "quantity_available": 0,
       "image": "images/SKU-0070.webp"
     },
@@ -66,8 +66,19 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 44,
+      "quantity_available": 43,
       "image": "images/SKU-0470.webp"
+    },
+    {
+      "id": "SKU-0523",
+      "name": "máy khắc",
+      "warehouse": "FK",
+      "collection": "Flower Knows",
+      "price": 19375750,
+      "retail_price": 26543000,
+      "desired_price": 19375750,
+      "quantity_available": 0,
+      "image": null
     },
     {
       "id": "SKU-0447",
@@ -88,7 +99,7 @@
       "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 93,
+      "quantity_available": 91,
       "image": "images/SKU-0057.webp"
     },
     {
@@ -110,7 +121,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 66,
+      "quantity_available": 64,
       "image": "images/SKU-0072.webp"
     },
     {
@@ -132,7 +143,7 @@
       "price": 64432,
       "retail_price": 165000,
       "desired_price": 120000,
-      "quantity_available": 29,
+      "quantity_available": 28,
       "image": "images/SKU-0118.webp"
     },
     {

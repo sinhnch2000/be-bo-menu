@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:07:41.284Z",
-  "count": 306,
+  "generated_at": "2026-12-30T21:22:29.257Z",
+  "count": 314,
   "items": [
     {
       "id": "SKU-0448",
@@ -150,7 +150,7 @@
       "price": 117348,
       "retail_price": 179000,
       "desired_price": 130000,
-      "quantity_available": 53
+      "quantity_available": 52
     },
     {
       "id": "SKU-0465",
@@ -320,7 +320,7 @@
       "price": 129466,
       "retail_price": 213000,
       "desired_price": 155000,
-      "quantity_available": 17
+      "quantity_available": 16
     },
     {
       "id": "SKU-0495",
@@ -361,6 +361,16 @@
       "retail_price": 10000,
       "desired_price": 7000,
       "quantity_available": 33
+    },
+    {
+      "id": "SKU-0519",
+      "name": "son mini",
+      "warehouse": "FK",
+      "collection": "Dior",
+      "price": 127840,
+      "retail_price": 176000,
+      "desired_price": 127840,
+      "quantity_available": 2
     },
     {
       "id": "SKU-0085",
@@ -420,7 +430,7 @@
       "price": 43175,
       "retail_price": 69000,
       "desired_price": 50000,
-      "quantity_available": 12
+      "quantity_available": 11
     },
     {
       "id": "SKU-0067",
@@ -450,7 +460,7 @@
       "price": 150670,
       "retail_price": 213000,
       "desired_price": 155000,
-      "quantity_available": 21
+      "quantity_available": 19
     },
     {
       "id": "SKU-0066",
@@ -480,7 +490,7 @@
       "price": 7850,
       "retail_price": 14000,
       "desired_price": 10000,
-      "quantity_available": 13
+      "quantity_available": 12
     },
     {
       "id": "SKU-0073",
@@ -490,7 +500,7 @@
       "price": 7325,
       "retail_price": 15000,
       "desired_price": 10000,
-      "quantity_available": 106
+      "quantity_available": 104
     },
     {
       "id": "SKU-0094",
@@ -509,7 +519,7 @@
       "collection": "Flower Knows",
       "price": 90850,
       "retail_price": 150000,
-      "desired_price": 110000,
+      "desired_price": 127840,
       "quantity_available": 0
     },
     {
@@ -520,7 +530,17 @@
       "price": 2748,
       "retail_price": 7000,
       "desired_price": 4000,
-      "quantity_available": 44
+      "quantity_available": 43
+    },
+    {
+      "id": "SKU-0523",
+      "name": "máy khắc",
+      "warehouse": "FK",
+      "collection": "Flower Knows",
+      "price": 19375750,
+      "retail_price": 26543000,
+      "desired_price": 19375750,
+      "quantity_available": 0
     },
     {
       "id": "SKU-0447",
@@ -540,7 +560,7 @@
       "price": 3794,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 93
+      "quantity_available": 91
     },
     {
       "id": "SKU-0493",
@@ -560,7 +580,7 @@
       "price": 5000,
       "retail_price": 8000,
       "desired_price": 5000,
-      "quantity_available": 66
+      "quantity_available": 64
     },
     {
       "id": "SKU-0112",
@@ -580,7 +600,7 @@
       "price": 64432,
       "retail_price": 165000,
       "desired_price": 120000,
-      "quantity_available": 29
+      "quantity_available": 28
     },
     {
       "id": "SKU-0472",
@@ -640,7 +660,7 @@
       "price": 39250,
       "retail_price": 62000,
       "desired_price": 45000,
-      "quantity_available": 25
+      "quantity_available": 24
     },
     {
       "id": "SKU-0001",
@@ -1010,7 +1030,7 @@
       "price": 400000,
       "retail_price": 550000,
       "desired_price": 400000,
-      "quantity_available": 17
+      "quantity_available": 16
     },
     {
       "id": "SKU-0007",
@@ -1040,7 +1060,7 @@
       "price": 55510,
       "retail_price": 90000,
       "desired_price": 65000,
-      "quantity_available": 34
+      "quantity_available": 33
     },
     {
       "id": "SKU-0482",
@@ -1050,7 +1070,7 @@
       "price": 255125,
       "retail_price": 365000,
       "desired_price": 270000,
-      "quantity_available": 12
+      "quantity_available": 11
     },
     {
       "id": "SKU-0483",
@@ -1070,7 +1090,7 @@
       "price": 255125,
       "retail_price": 365000,
       "desired_price": 270000,
-      "quantity_available": 49
+      "quantity_available": 48
     },
     {
       "id": "SKU-0481",
@@ -1090,7 +1110,7 @@
       "price": 117750,
       "retail_price": 170000,
       "desired_price": 122000,
-      "quantity_available": 24
+      "quantity_available": 23
     },
     {
       "id": "SKU-0484",
@@ -1110,7 +1130,7 @@
       "price": 98125,
       "retail_price": 155000,
       "desired_price": 110000,
-      "quantity_available": 26
+      "quantity_available": 24
     },
     {
       "id": "SKU-0469",
@@ -1160,7 +1180,7 @@
       "price": 155038,
       "retail_price": 221000,
       "desired_price": 161000,
-      "quantity_available": 6
+      "quantity_available": 5
     },
     {
       "id": "SKU-0234",
@@ -1400,7 +1420,7 @@
       "price": 6058,
       "retail_price": 90000,
       "desired_price": 60000,
-      "quantity_available": 6
+      "quantity_available": 4
     },
     {
       "id": "SKU-0468",
@@ -1420,7 +1440,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 115
+      "quantity_available": 113
     },
     {
       "id": "SKU-0425",
@@ -1430,7 +1450,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 78
+      "quantity_available": 75
     },
     {
       "id": "SKU-0431",
@@ -1450,7 +1470,7 @@
       "price": 144381,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 48
+      "quantity_available": 47
     },
     {
       "id": "SKU-0432",
@@ -1470,7 +1490,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 41
+      "quantity_available": 40
     },
     {
       "id": "SKU-0419",
@@ -1513,6 +1533,16 @@
       "quantity_available": 21
     },
     {
+      "id": "SKU-0522",
+      "name": "highlight PK03 mini",
+      "warehouse": "FK",
+      "collection": "snow",
+      "price": 39950,
+      "retail_price": 192000,
+      "desired_price": 140000,
+      "quantity_available": 0
+    },
+    {
       "id": "SKU-0414",
       "name": "highlight SW01",
       "warehouse": "FK",
@@ -1520,7 +1550,17 @@
       "price": 121594,
       "retail_price": 195000,
       "desired_price": 140000,
-      "quantity_available": 40
+      "quantity_available": 39
+    },
+    {
+      "id": "SKU-0521",
+      "name": "highlight SW01 mini",
+      "warehouse": "FK",
+      "collection": "snow",
+      "price": 39950,
+      "retail_price": 55000,
+      "desired_price": 39950,
+      "quantity_available": 0
     },
     {
       "id": "SKU-0430",
@@ -1530,7 +1570,7 @@
       "price": 55510,
       "retail_price": 110000,
       "desired_price": 71000,
-      "quantity_available": 42
+      "quantity_available": 41
     },
     {
       "id": "SKU-0429",
@@ -1560,7 +1600,7 @@
       "price": 7220,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 92
+      "quantity_available": 91
     },
     {
       "id": "SKU-0407",
@@ -1637,10 +1677,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 209281,
+      "price": 209102,
       "retail_price": 315000,
       "desired_price": 230000,
-      "quantity_available": 52
+      "quantity_available": 53
     },
     {
       "id": "SKU-0406",
@@ -1670,7 +1710,7 @@
       "price": 93873,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 21
+      "quantity_available": 20
     },
     {
       "id": "SKU-0427",
@@ -1730,7 +1770,7 @@
       "price": 123499,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 36
+      "quantity_available": 34
     },
     {
       "id": "SKU-0399",
@@ -1790,7 +1830,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 25
+      "quantity_available": 24
     },
     {
       "id": "SKU-0446",
@@ -1800,7 +1840,7 @@
       "price": 13738,
       "retail_price": 21000,
       "desired_price": 15000,
-      "quantity_available": 27
+      "quantity_available": 26
     },
     {
       "id": "SKU-0506",
@@ -1870,7 +1910,7 @@
       "price": 170000,
       "retail_price": 240000,
       "desired_price": 170000,
-      "quantity_available": 10
+      "quantity_available": 9
     },
     {
       "id": "SKU-0039",
@@ -2130,7 +2170,7 @@
       "price": 152569,
       "retail_price": 230000,
       "desired_price": 165000,
-      "quantity_available": 18
+      "quantity_available": 17
     },
     {
       "id": "SKU-0141",
@@ -2260,7 +2300,7 @@
       "price": 45000,
       "retail_price": 70000,
       "desired_price": 45000,
-      "quantity_available": 21
+      "quantity_available": 20
     },
     {
       "id": "SKU-0060",
@@ -2340,7 +2380,7 @@
       "price": 129442,
       "retail_price": 206000,
       "desired_price": 150000,
-      "quantity_available": 20
+      "quantity_available": 19
     },
     {
       "id": "SKU-0379",
@@ -2350,7 +2390,7 @@
       "price": 194000,
       "retail_price": 265000,
       "desired_price": 194000,
-      "quantity_available": 4
+      "quantity_available": 3
     },
     {
       "id": "SKU-0048",
@@ -2410,7 +2450,7 @@
       "price": 149150,
       "retail_price": 230000,
       "desired_price": 160000,
-      "quantity_available": 14
+      "quantity_available": 13
     },
     {
       "id": "SKU-0035",
@@ -2437,10 +2477,10 @@
       "name": "mắt 01",
       "warehouse": "FK",
       "collection": "thỏ",
-      "price": 188554,
+      "price": 194524,
       "retail_price": 320000,
       "desired_price": 230000,
-      "quantity_available": 6
+      "quantity_available": 14
     },
     {
       "id": "SKU-0103",
@@ -2550,7 +2590,7 @@
       "price": 122662,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 20
+      "quantity_available": 19
     },
     {
       "id": "SKU-0138",
@@ -2620,7 +2660,7 @@
       "price": 39856,
       "retail_price": 75000,
       "desired_price": 45000,
-      "quantity_available": 52
+      "quantity_available": 51
     },
     {
       "id": "SKU-0195",
@@ -2650,7 +2690,7 @@
       "price": 133346,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 5
+      "quantity_available": 4
     },
     {
       "id": "SKU-0194",
@@ -2670,7 +2710,7 @@
       "price": 122309,
       "retail_price": 192000,
       "desired_price": 140000,
-      "quantity_available": 110
+      "quantity_available": 108
     },
     {
       "id": "SKU-0488",
@@ -2807,10 +2847,10 @@
       "name": "mắt 02",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 194870,
+      "price": 195193,
       "retail_price": 295000,
       "desired_price": 200000,
-      "quantity_available": 61
+      "quantity_available": 64
     },
     {
       "id": "SKU-0186",
@@ -2860,7 +2900,7 @@
       "price": 5975,
       "retail_price": 21000,
       "desired_price": 12000,
-      "quantity_available": 102
+      "quantity_available": 100
     },
     {
       "id": "SKU-0191",
@@ -2890,7 +2930,7 @@
       "price": 227341,
       "retail_price": 340000,
       "desired_price": 245000,
-      "quantity_available": 22
+      "quantity_available": 21
     },
     {
       "id": "SKU-0190",
@@ -3060,6 +3100,46 @@
       "price": 140000,
       "retail_price": 192000,
       "desired_price": 140000,
+      "quantity_available": 0
+    },
+    {
+      "id": "SKU-0517",
+      "name": "cushion mini",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 302000,
+      "retail_price": 414000,
+      "desired_price": 302000,
+      "quantity_available": 2
+    },
+    {
+      "id": "SKU-0518",
+      "name": "son  440",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 495380,
+      "retail_price": 679000,
+      "desired_price": 495380,
+      "quantity_available": 1
+    },
+    {
+      "id": "SKU-0524",
+      "name": "son 07",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 615230,
+      "retail_price": 843000,
+      "desired_price": 615230,
+      "quantity_available": 0
+    },
+    {
+      "id": "SKU-0520",
+      "name": "son 7B",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 667165,
+      "retail_price": 914000,
+      "desired_price": 667165,
       "quantity_available": 0
     }
   ]

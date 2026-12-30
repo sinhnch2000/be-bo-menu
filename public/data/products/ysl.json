@@ -1,0 +1,51 @@
+{
+  "collection": "YSL",
+  "slug": "ysl",
+  "count": 4,
+  "items": [
+    {
+      "id": "SKU-0517",
+      "name": "cushion mini",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 302000,
+      "retail_price": 414000,
+      "desired_price": 302000,
+      "quantity_available": 2,
+      "image": null
+    },
+    {
+      "id": "SKU-0518",
+      "name": "son  440",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 495380,
+      "retail_price": 679000,
+      "desired_price": 495380,
+      "quantity_available": 1,
+      "image": null
+    },
+    {
+      "id": "SKU-0524",
+      "name": "son 07",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 615230,
+      "retail_price": 843000,
+      "desired_price": 615230,
+      "quantity_available": 0,
+      "image": null
+    },
+    {
+      "id": "SKU-0520",
+      "name": "son 7B",
+      "warehouse": "FK",
+      "collection": "YSL",
+      "price": 667165,
+      "retail_price": 914000,
+      "desired_price": 667165,
+      "quantity_available": 0,
+      "image": null
+    }
+  ]
+}
