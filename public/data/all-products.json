@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:22:29.257Z",
-  "count": 314,
+  "generated_at": "2026-12-31T02:41:25.310Z",
+  "count": 317,
   "items": [
     {
       "id": "SKU-0448",
@@ -151,6 +151,16 @@
       "retail_price": 179000,
       "desired_price": 130000,
       "quantity_available": 52
+    },
+    {
+      "id": "SKU-0525",
+      "name": "má 03",
+      "warehouse": "FK",
+      "collection": "cupid",
+      "price": 111860,
+      "retail_price": 154000,
+      "desired_price": 111860,
+      "quantity_available": 0
     },
     {
       "id": "SKU-0465",
@@ -1193,6 +1203,16 @@
       "quantity_available": 0
     },
     {
+      "id": "SKU-0526",
+      "name": "highlight M02",
+      "warehouse": "FK",
+      "collection": "LA",
+      "price": 155805,
+      "retail_price": 214000,
+      "desired_price": 155805,
+      "quantity_available": 0
+    },
+    {
       "id": "SKU-0356",
       "name": "kem lót",
       "warehouse": "FK",
@@ -1983,6 +2003,16 @@
       "quantity_available": 0
     },
     {
+      "id": "SKU-0527",
+      "name": "má 01",
+      "warehouse": "FK",
+      "collection": "sò",
+      "price": 151810,
+      "retail_price": 208000,
+      "desired_price": 151810,
+      "quantity_available": 0
+    },
+    {
       "id": "SKU-0116",
       "name": "má 03",
       "warehouse": "FK",
@@ -2519,7 +2549,7 @@
       "collection": "thỏ",
       "price": 115000,
       "retail_price": 160000,
-      "desired_price": 115000,
+      "desired_price": 131835,
       "quantity_available": 0
     },
     {
@@ -2799,7 +2829,7 @@
       "collection": "unicorn",
       "price": 155000,
       "retail_price": 213000,
-      "desired_price": 155000,
+      "desired_price": 155805,
       "quantity_available": 0
     },
     {

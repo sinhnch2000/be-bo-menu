@@ -1,7 +1,7 @@
 {
   "collection": "LA",
   "slug": "la",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "SKU-0101",
@@ -55,6 +55,17 @@
       "price": 170000,
       "retail_price": 235000,
       "desired_price": 170000,
+      "quantity_available": 0,
+      "image": null
+    },
+    {
+      "id": "SKU-0526",
+      "name": "highlight M02",
+      "warehouse": "FK",
+      "collection": "LA",
+      "price": 155805,
+      "retail_price": 214000,
+      "desired_price": 155805,
       "quantity_available": 0,
       "image": null
     },

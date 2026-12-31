@@ -1,7 +1,7 @@
 {
   "collection": "sò",
   "slug": "so",
-  "count": 26,
+  "count": 27,
   "items": [
     {
       "id": "SKU-0466",
@@ -145,6 +145,17 @@
       "desired_price": 12000,
       "quantity_available": 0,
       "image": "images/SKU-0134.webp"
+    },
+    {
+      "id": "SKU-0527",
+      "name": "má 01",
+      "warehouse": "FK",
+      "collection": "sò",
+      "price": 151810,
+      "retail_price": 208000,
+      "desired_price": 151810,
+      "quantity_available": 0,
+      "image": null
     },
     {
       "id": "SKU-0116",

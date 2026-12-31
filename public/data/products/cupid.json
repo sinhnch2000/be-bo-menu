@@ -1,7 +1,7 @@
 {
   "collection": "cupid",
   "slug": "cupid",
-  "count": 21,
+  "count": 22,
   "items": [
     {
       "id": "SKU-0117",
@@ -90,6 +90,17 @@
       "desired_price": 130000,
       "quantity_available": 52,
       "image": "images/SKU-0501.webp"
+    },
+    {
+      "id": "SKU-0525",
+      "name": "má 03",
+      "warehouse": "FK",
+      "collection": "cupid",
+      "price": 111860,
+      "retail_price": 154000,
+      "desired_price": 111860,
+      "quantity_available": 0,
+      "image": null
     },
     {
       "id": "SKU-0465",
