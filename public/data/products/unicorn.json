@@ -63,10 +63,10 @@
       "name": "gương hồng",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 133346,
+      "price": 138567,
       "retail_price": 215000,
       "desired_price": 155000,
-      "quantity_available": 4,
+      "quantity_available": 104,
       "image": "images/SKU-0157.webp"
     },
     {
@@ -88,7 +88,7 @@
       "price": 122309,
       "retail_price": 192000,
       "desired_price": 140000,
-      "quantity_available": 108,
+      "quantity_available": 107,
       "image": "images/SKU-0193.webp"
     },
     {
@@ -173,10 +173,10 @@
       "name": "má 01",
       "warehouse": "FK",
       "collection": "unicorn",
-      "price": 153075,
+      "price": 154420,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 8,
+      "quantity_available": 58,
       "image": "images/SKU-0150.webp"
     },
     {
@@ -242,7 +242,7 @@
       "price": 195193,
       "retail_price": 295000,
       "desired_price": 200000,
-      "quantity_available": 64,
+      "quantity_available": 63,
       "image": "images/SKU-0151.webp"
     },
     {
@@ -297,7 +297,7 @@
       "price": 5975,
       "retail_price": 21000,
       "desired_price": 12000,
-      "quantity_available": 100,
+      "quantity_available": 99,
       "image": "images/SKU-0156.webp"
     },
     {

@@ -33,7 +33,7 @@
       "price": 43507,
       "retail_price": 75000,
       "desired_price": 50000,
-      "quantity_available": 113,
+      "quantity_available": 112,
       "image": "images/SKU-0426.jpg"
     },
     {
@@ -44,7 +44,7 @@
       "price": 39580,
       "retail_price": 65000,
       "desired_price": 41000,
-      "quantity_available": 75,
+      "quantity_available": 74,
       "image": "images/SKU-0425.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "price": 140353,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 40,
+      "quantity_available": 39,
       "image": "images/SKU-0420.webp"
     },
     {
@@ -198,7 +198,7 @@
       "price": 7225,
       "retail_price": 17000,
       "desired_price": 12000,
-      "quantity_available": 91,
+      "quantity_available": 90,
       "image": "images/SKU-0424.jpg"
     },
     {
@@ -239,10 +239,10 @@
       "name": "má 03",
       "warehouse": "FK",
       "collection": "snow",
-      "price": 149150,
+      "price": 146765,
       "retail_price": 220000,
       "desired_price": 160000,
-      "quantity_available": 1,
+      "quantity_available": 41,
       "image": "images/SKU-0409.jpg"
     },
     {
@@ -330,7 +330,7 @@
       "price": 93873,
       "retail_price": 145000,
       "desired_price": 105000,
-      "quantity_available": 20,
+      "quantity_available": 19,
       "image": "images/SKU-0422.jpg"
     },
     {
@@ -396,7 +396,7 @@
       "price": 123499,
       "retail_price": 185000,
       "desired_price": 135000,
-      "quantity_available": 34,
+      "quantity_available": 33,
       "image": "images/SKU-0398.jpg"
     },
     {
